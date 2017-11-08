@@ -1,0 +1,1 @@
+The page is for anything regarding User Reviews.
